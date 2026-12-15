@@ -1,61 +1,84 @@
 ---
 layout: single
-permalink: /research/index.html
 title: "Research"
+permalink: /research/index.html
 author_profile: true
 ---
 
-
 ## Research Overview
 
-My research lies at the intersection of artificial intelligence,
-computational physics, nonlinear dynamics, and intelligent control.
-I develop physics-aware learning methodologies for understanding,
-predicting, and controlling complex dynamical systems.
+My research lies at the intersection of artificial intelligence, computational physics, nonlinear dynamics, and intelligent control.
 
-## Research Thrusts
+I focus on developing physics-aware, generalizable, and data-driven computational frameworks for understanding and controlling complex physical systems.
 
-### 1. Scientific Machine Learning and Physics-Aware AI
+## Research Directions
 
-- Integration of physical principles with machine learning
-- Physics-aware state representations
-- Dimensionless modeling and policy generalization
-- Data-driven modeling of complex physical systems
+### Dynamics-Informed and Time-Aware Reinforcement Learning
 
-### 2. Agentic AI and Reinforcement Learning
+Development of dynamics-informed and time-aware reinforcement learning methodologies for intelligent control and policy transfer across nonlinear dynamical systems.
 
-- Deep reinforcement learning for autonomous control
-- Adaptive decision-making in nonlinear systems
-- Recurrent neural networks and temporal learning
-- Hybrid model predictive control and reinforcement learning
-- Robustness and transferability of learned policies
+### Hierarchical Reinforcement Learning
 
-### 3. Nonlinear Dynamics and Intelligent Control
+Investigation of hierarchical reinforcement learning approaches for response switching and control of nonlinear dynamical systems exhibiting multiple coexisting responses.
 
-- Multistability and coexisting attractors
-- Basin of attraction analysis
-- Attractor switching and stabilization
-- Sustained oscillations in nonlinear mechanical systems
-- Disturbance rejection and recovery
+### Intelligent Control and Renewable Energy
 
-### 4. Computational Physics and Mechanics
+Application of reinforcement learning to power take-off control of oscillating surge wave energy converters operating under irregular wave excitation.
 
-- Computational fluid dynamics
-- Fluid–structure interaction
-- Numerical modeling and simulation
-- Unsteady aerodynamics
-- Cardiovascular flow modeling
+### Scientific Machine Learning and Computational Physics
 
-### 5. Renewable Energy Systems
+Integration of machine learning, recurrent neural networks, physics-based modeling, and numerical simulations for complex scientific and engineering applications.
 
-- Intelligent control of wave energy converters
-- Energy harvesting under irregular ocean excitation
-- Adaptive power extraction
-- Learning-based optimization of dynamical systems
+### Computational Fluid Dynamics and Fluid–Structure Interaction
 
-## Research Vision
+Computational investigation of unsteady flow phenomena, vortex-induced vibrations, oscillating structures, and nonlinear fluid–structure interactions.
 
-My long-term research vision is to develop intelligent,
-physically grounded, and generalizable computational
-frameworks that bridge artificial intelligence and
-fundamental scientific principles across engineering domains.
+### Cardiovascular Flow Modeling
+
+Application of computational fluid dynamics and numerical simulations to cardiovascular flow analysis and biomedical engineering problems.
+
+## Research Contributions
+
+### Stevens Flood Advisory System
+
+Davidson Laboratory, Stevens Institute of Technology.
+
+Supported real-time flood forecast performance assessment for the Port Authority of New York and New Jersey.
+
+### NIH-Funded Human Heart Flow Analysis
+
+Computational Fluid Dynamics Laboratory, University of North Texas.
+
+Contributed to NIH proposal development and conducted two-dimensional and three-dimensional cardiovascular flow simulations using ANSYS.
+
+## Research Methods and Technical Expertise
+
+### Artificial Intelligence and Machine Learning
+
+- Deep Reinforcement Learning: DQN, DDPG, SAC, PPO
+- Hierarchical Reinforcement Learning
+- Recurrent Neural Networks (RNNs)
+- Long Short-Term Memory Networks (LSTM)
+- Physics-Informed Machine Learning
+- Model Predictive Control (MPC)
+- Optimization
+
+### Scientific Computing and Programming
+
+- Python: NumPy, pandas, Matplotlib, scikit-learn
+- MATLAB: Reinforcement Learning and Deep Learning Toolboxes
+- C, C++, and Fortran
+- Mathematica
+
+### Computational Modeling and Simulation
+
+- ANSYS Fluent
+- ANSYS Workbench
+- Tecplot
+- Computational Fluid Dynamics
+- Nonlinear Dynamics
+- Fluid–Structure Interaction
+
+## Research Outputs
+
+For peer-reviewed publications and ongoing research manuscripts, please visit my [Publications page](/publications/).
