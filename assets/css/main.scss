@@ -143,3 +143,37 @@ body {
         color: #8DBCE6;
     }
 }
+/* Fix navigation background and visibility */
+
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .hidden-links {
+    background-color: #142B45 !important;
+}
+
+.greedy-nav a {
+    color: #FFFFFF !important;
+}
+
+.greedy-nav a:hover {
+    color: #B8D8F5 !important;
+}
+
+.greedy-nav button {
+    background-color: #142B45 !important;
+    color: #FFFFFF !important;
+}
+
+.greedy-nav .navicon,
+.greedy-nav .navicon::before,
+.greedy-nav .navicon::after {
+    background-color: #FFFFFF !important;
+}
+
+.masthead i,
+.masthead svg {
+    color: #FFFFFF !important;
+}
