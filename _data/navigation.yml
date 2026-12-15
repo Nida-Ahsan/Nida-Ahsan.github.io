@@ -17,8 +17,8 @@ main:
   - title: "Talks & Awards"
     url: /talks/
 
-  - title: "CV"
-    url: /cv/
+ - title: "CV & Resume"
+  url: /cv/
 
   - title: "Contact"
     url: /contact/
