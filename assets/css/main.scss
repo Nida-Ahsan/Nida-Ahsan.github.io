@@ -1,16 +1,26 @@
+---
+---
 
----
----
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
 
 @import
     "vendor/breakpoint/breakpoint",
+
     "themes",
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
     "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
     "include/mixins",
     "vendor/susy/susy",
+
     "layout/reset",
     "layout/base",
+
     "include/utilities",
     "layout/tables",
     "layout/buttons",
@@ -19,442 +29,169 @@
     "layout/navigation",
     "layout/footer",
     "syntax",
+
     "layout/forms",
+
     "layout/page",
     "layout/archive",
     "layout/sidebar"
 ;
-
 /* ==========================================
-   NIDA AHSAN — MATTE RAINBOW DESIGN SYSTEM
+   Nida Ahsan - Custom Academic Website Design
    ========================================== */
 
-/* 1. MASTER COLOR PALETTE */
-
-:root {
-    --matte-red:     #C93645;
-    --matte-orange:  #DF8038;
-    --matte-yellow:  #DDB63D;
-    --matte-green:   #39976A;
-    --matte-blue:    #378DBB;
-    --matte-indigo:  #5149A5;
-    --matte-violet:  #9850B5;
-
-    /* Darker shades for readable text */
-    --red-dark:      #B52D3C;
-    --orange-dark:   #B65E24;
-    --yellow-dark:   #896900;
-    --green-dark:    #287B53;
-    --blue-dark:     #28769F;
-    --violet-dark:   #85439F;
-
-    /* Neutral colors */
-    --background:    #FFFEFC;
-    --surface:       #FFFFFF;
-    --footer-bg:     #F8F7F5;
-    --body-text:     #333333;
-    --muted-text:    #666666;
-    --border-color:  #E8E3E0;
-
-    /* Heading colors */
-    --heading-1: var(--matte-red);
-    --heading-2: var(--matte-indigo);
-    --heading-3: var(--violet-dark);
-    --heading-4: var(--green-dark);
-    --heading-5: var(--orange-dark);
-    --heading-6: var(--blue-dark);
-
-    /* Link colors */
-    --link-color:   var(--blue-dark);
-    --link-hover:   var(--red-dark);
-    --link-visited: var(--violet-dark);
-
-    /* Button colors */
-    --button-primary:   var(--red-dark);
-    --button-secondary: var(--matte-indigo);
-    --button-download:  var(--green-dark);
-    --button-external:  var(--blue-dark);
-    --button-contact:   var(--violet-dark);
-
-    /* Rainbow gradient */
-    --rainbow: linear-gradient(
-        90deg,
-        var(--matte-red),
-        var(--matte-orange),
-        var(--matte-yellow),
-        var(--matte-green),
-        var(--matte-blue),
-        var(--matte-indigo),
-        var(--matte-violet)
-    );
-}
-
-/* 2. GENERAL TYPOGRAPHY */
-
+/* Typography */
 body {
     font-family: "Inter", "Segoe UI", Arial, sans-serif;
     line-height: 1.7;
-    background-color: var(--background);
-    color: var(--body-text);
 }
 
-/* 3. NAVIGATION BAR */
-
+/* Navigation bar */
 .masthead {
-    border-top: 5px solid transparent;
-    border-image: var(--rainbow) 1;
-    border-bottom: 1px solid var(--border-color);
+    background-color: #142B45;
+    border-bottom: 3px solid #376B9E;
 }
 
-.masthead,
-.masthead__inner-wrap,
-.masthead__menu,
-.masthead nav,
-.greedy-nav,
-.greedy-nav ul,
-.greedy-nav li,
-.greedy-nav .visible-links,
-.greedy-nav .hidden-links {
-    background-color: var(--surface) !important;
+.greedy-nav {
+    background-color: #142B45;
 }
 
 .greedy-nav a {
-    background-color: transparent !important;
-    color: var(--body-text) !important;
+    color: #FFFFFF !important;
     font-weight: 500;
-    transition: color 0.2s ease;
+}
+
+.greedy-nav a:hover {
+    color: #B8D8F5 !important;
+}
+
+.greedy-nav .hidden-links {
+    background-color: #142B45;
 }
 
 /* Website name */
-
-.masthead .masthead__menu-item--lg a,
-.greedy-nav .site-title {
-    color: var(--matte-red) !important;
+.masthead__menu-item--lg a {
     font-weight: 700;
     letter-spacing: 0.5px;
 }
 
-/* Individual navigation colors */
-
-.greedy-nav a[href$="/research/"] {
-    color: var(--red-dark) !important;
-}
-
-.greedy-nav a[href$="/portfolio/"] {
-    color: var(--orange-dark) !important;
-}
-
-.greedy-nav a[href$="/publications/"] {
-    color: var(--yellow-dark) !important;
-}
-
-.greedy-nav a[href$="/teaching/"] {
-    color: var(--green-dark) !important;
-}
-
-.greedy-nav a[href$="/talks/"] {
-    color: var(--blue-dark) !important;
-}
-
-.greedy-nav a[href$="/cv/"] {
-    color: var(--matte-indigo) !important;
-}
-
-.greedy-nav a[href$="/contact/"] {
-    color: var(--violet-dark) !important;
-}
-
-.greedy-nav a:hover {
-    color: var(--red-dark) !important;
-    text-decoration: underline;
-}
-
-/* Navigation menu icon */
-
-.greedy-nav button {
-    background-color: var(--surface) !important;
-    color: var(--matte-indigo) !important;
-}
-
-.greedy-nav .navicon,
-.greedy-nav .navicon::before,
-.greedy-nav .navicon::after {
-    background-color: var(--matte-indigo) !important;
-}
-
-.masthead i,
-.masthead svg {
-    color: var(--matte-indigo) !important;
-}
-
-/* 4. HEADING HIERARCHY */
-
-/* H1 — Red */
-
-.page__title,
-.archive__title,
-.page__content h1 {
-    color: var(--heading-1);
+/* Page titles */
+.page__title {
+    color: #142B45;
     font-weight: 700;
     letter-spacing: -0.5px;
 }
 
-/* H2 — Indigo */
-
+/* Section headings */
 .page__content h2 {
-    color: var(--heading-2);
-    font-weight: 650;
-    border-bottom: 2px solid var(--border-color);
+    color: #376B9E;
+    border-bottom: 2px solid #DCE7F1;
     padding-bottom: 8px;
     margin-top: 1.8em;
 }
 
-/* H3 — Violet */
-
 .page__content h3 {
-    color: var(--heading-3);
-    font-weight: 600;
+    color: #376B9E;
 }
 
-/* H4 — Green */
-
-.page__content h4 {
-    color: var(--heading-4);
-    font-weight: 600;
-}
-
-/* H5 — Orange */
-
-.page__content h5 {
-    color: var(--heading-5);
-    font-weight: 600;
-}
-
-/* H6 — Blue */
-
-.page__content h6 {
-    color: var(--heading-6);
-    font-weight: 600;
-}
-
-/* Archive and project headings */
-
-.archive__item-title,
-.archive__item-title a {
-    color: var(--heading-2);
-}
-
-/* 5. PROFILE AND SIDEBAR */
-
+/* Profile photograph */
 .author__avatar img {
-    border: 3px solid var(--matte-red);
+    border: 3px solid #376B9E;
     padding: 3px;
 }
 
-.author__name,
-.author__name a {
-    color: var(--matte-red) !important;
+/* Sidebar */
+.author__name {
     font-weight: 700;
     font-size: 1.2em;
 }
 
 .author__bio {
-    color: var(--body-text);
     font-size: 0.85em;
     line-height: 1.6;
 }
 
-.author__urls a {
-    color: var(--body-text);
+/* Links */
+.page__content a {
+    color: #376B9E;
+    text-decoration: none;
 }
 
-.author__urls a:hover {
-    color: var(--red-dark);
-}
-
-/* Sidebar icons */
-
-.author__urls li:nth-child(7n+1) i {
-    color: var(--matte-red);
-}
-
-.author__urls li:nth-child(7n+2) i {
-    color: var(--matte-orange);
-}
-
-.author__urls li:nth-child(7n+3) i {
-    color: var(--yellow-dark);
-}
-
-.author__urls li:nth-child(7n+4) i {
-    color: var(--matte-green);
-}
-
-.author__urls li:nth-child(7n+5) i {
-    color: var(--matte-blue);
-}
-
-.author__urls li:nth-child(7n+6) i {
-    color: var(--matte-indigo);
-}
-
-.author__urls li:nth-child(7n+7) i {
-    color: var(--matte-violet);
-}
-
-/* 6. HYPERLINKS */
-
-.page__content a:not(.btn),
-.archive__item-excerpt a {
-    color: var(--link-color);
+.page__content a:hover {
     text-decoration: underline;
-    text-underline-offset: 3px;
 }
 
-.page__content a:not(.btn):visited {
-    color: var(--link-visited);
-}
-
-.page__content a:not(.btn):hover {
-    color: var(--link-hover);
-}
-
-/* 7. BUTTONS */
-
-.btn {
-    border-radius: 5px;
-    font-weight: 500;
-    text-decoration: none !important;
-    transition: background-color 0.2s ease;
-}
-
-.btn--primary {
-    background-color: var(--button-primary) !important;
-    color: #FFFFFF !important;
-}
-
-.btn--secondary,
-.btn--info {
-    background-color: var(--button-secondary) !important;
-    color: #FFFFFF !important;
-}
-
-.btn--download,
-.btn--success,
-.btn[download] {
-    background-color: var(--button-download) !important;
-    color: #FFFFFF !important;
-}
-
-.btn--external {
-    background-color: var(--button-external) !important;
-    color: #FFFFFF !important;
-}
-
-.btn--contact {
-    background-color: var(--button-contact) !important;
-    color: #FFFFFF !important;
-}
-
-.btn--inverse {
-    background-color: transparent !important;
-    border: 1px solid var(--matte-indigo);
-    color: var(--matte-indigo) !important;
-}
-
-.btn[download] {
-    border-color: var(--button-download);
-}
-
-.btn:hover {
-    filter: brightness(0.90);
-}
-
-a:focus-visible,
-button:focus-visible {
-    outline: 2px solid var(--matte-indigo);
-    outline-offset: 3px;
-}
-
-/* 8. DECORATIVE ELEMENTS */
-
-hr {
-    border: none;
-    height: 2px;
-    background: var(--rainbow);
-}
-
-.page__content blockquote {
-    border-left: 4px solid var(--matte-indigo);
-    background-color: rgba(81, 73, 165, 0.05);
-    padding: 12px 18px;
-}
-
-/* 9. TABLES */
-
-.page__content table th {
-    background-color: rgba(81, 73, 165, 0.08);
-    color: var(--matte-indigo);
-}
-
-.page__content table td {
-    border-color: var(--border-color);
-}
-
-/* 10. FOOTER */
-
+/* Footer */
 .page__footer {
-    background-color: var(--footer-bg);
-    color: var(--muted-text);
-    border-top: 4px solid transparent;
-    border-image: var(--rainbow) 1;
+    background-color: #142B45;
+    color: #FFFFFF;
 }
 
 .page__footer a {
-    color: var(--matte-indigo) !important;
+    color: #DCE7F1 !important;
 }
 
-.page__footer a:hover {
-    color: var(--red-dark) !important;
-}
-
-/* 11. DARK MODE PALETTE */
-
+/* Dark mode compatibility */
 @media (prefers-color-scheme: dark) {
-    :root {
-        --background: #1C1B20;
-        --surface: #25242B;
-        --footer-bg: #25242B;
-        --body-text: #EAE7EC;
-        --muted-text: #BDB8C2;
-        --border-color: #45414A;
-
-        --heading-1: #F0808C;
-        --heading-2: #B0A8F0;
-        --heading-3: #D2A1E6;
-        --heading-4: #8BD5AD;
-        --heading-5: #F1AF78;
-        --heading-6: #8CC8EA;
-
-        --link-color: #8CC8EA;
-        --link-hover: #F0808C;
-        --link-visited: #D2A1E6;
+    .page__title {
+        color: #8DBCE6;
     }
 
-    .masthead .greedy-nav a,
-    .author__name,
-    .author__name a,
-    .page__footer a {
-        color: var(--body-text) !important;
+    .page__content h2,
+    .page__content h3,
+    .page__content a {
+        color: #8DBCE6;
     }
+}
+/* Fix navigation background and visibility */
 
-    .masthead .masthead__menu-item--lg a,
-    .author__name,
-    .author__name a {
-        color: var(--heading-1) !important;
-    }
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .hidden-links {
+    background-color: #142B45 !important;
+}
 
-    .btn--inverse:not([download]) {
-        color: var(--heading-2) !important;
-    }
+.greedy-nav a {
+    color: #FFFFFF !important;
+}
+
+.greedy-nav a:hover {
+    color: #B8D8F5 !important;
+}
+
+.greedy-nav button {
+    background-color: #142B45 !important;
+    color: #FFFFFF !important;
+}
+
+.greedy-nav .navicon,
+.greedy-nav .navicon::before,
+.greedy-nav .navicon::after {
+    background-color: #FFFFFF !important;
+}
+
+.masthead i,
+.masthead svg {
+    color: #FFFFFF !important;
+}
+
+/* Override default theme navigation background */
+
+.masthead .masthead__inner-wrap,
+.masthead .masthead__menu,
+.masthead nav,
+.masthead .greedy-nav,
+.masthead .greedy-nav ul,
+.masthead .greedy-nav li,
+.masthead .greedy-nav a {
+    background: #142B45 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+}
+
+.masthead .greedy-nav a:hover {
+    color: #B8D8F5 !important;
 }
