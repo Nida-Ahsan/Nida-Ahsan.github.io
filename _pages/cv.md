@@ -1,64 +1,48 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "CV & Resume"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+<p>
+My academic curriculum vitae and professional resume
+are available below.
+</p>
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+<h2>Academic Curriculum Vitae</h2>
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+<p>
+A comprehensive overview of my academic background,
+research experience, publications, teaching experience,
+technical expertise, and professional achievements.
+</p>
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+<a href="/files/Nida_CV.pdf"
+   class="btn btn--primary"
+   target="_blank" rel="noopener noreferrer">
+   <i class="fas fa-file-pdf"></i> View Academic CV
+</a>
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+<a href="/files/Nida_CV.pdf"
+   class="btn btn--inverse" download>
+   <i class="fas fa-download"></i> Download CV
+</a>
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+<h2>Professional Resume</h2>
+
+<p>
+A concise overview of my professional experience,
+research background, technical skills, and qualifications.
+</p>
+
+<a href="/files/Nida_Resume.pdf"
+   class="btn btn--primary"
+   target="_blank" rel="noopener noreferrer">
+   <i class="fas fa-file-pdf"></i> View Resume
+</a>
+
+<a href="/files/Nida_Resume.pdf"
+   class="btn btn--inverse" download>
+   <i class="fas fa-download"></i> Download Resume
+</a>
