@@ -23,3 +23,25 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+
+<script>
+(function () {
+    const pageColors = {
+        research:     "#C93645",
+        portfolio:    "#B65E24",
+        publications: "#896900",
+        teaching:     "#287B53",
+        talks:        "#28769F",
+        cv:           "#5149A5",
+        contact:      "#85439F"
+    };
+
+    const page = window.location.pathname
+        .split("/").filter(Boolean)[0];
+
+    document.documentElement.style.setProperty(
+        "--page-accent",
+        pageColors[page] || "#252525"
+    );
+})();
+</script>
