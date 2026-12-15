@@ -3,3 +3,18 @@
 {% include analytics.html %}
 
 {% include comments-providers/scripts.html %}
+<!-- Open external links in a new tab -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (link) {
+        if (
+            (link.protocol === "http:" ||
+             link.protocol === "https:") &&
+            link.origin !== window.location.origin
+        ) {
+            link.setAttribute("target", "_blank");
+            link.setAttribute("rel", "noopener noreferrer");
+        }
+    });
+});
+</script>
