@@ -1,36 +1,78 @@
 ---
-layout: archive
+layout: single
 title: "Publications"
-permalink: /publications/
+permalink: /publications/index.html
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>
+Explore my research publications and academic profiles:
+</p>
 
-{% include base_path %}
+<p>
+  <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">
+    Google Scholar
+  </a>
+  |
+  <a href="{{ site.author.orcid }}" target="_blank" rel="noopener noreferrer">
+    ORCID
+  </a>
+  |
+  <a href="{{ site.author.researchgate }}" target="_blank" rel="noopener noreferrer">
+    ResearchGate
+  </a>
+</p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Peer-Reviewed Journal Articles</h2>
 
+<p>
+  <strong>Bifurcations and Route to Chaos for Flow over an Oscillating Airfoil</strong>
+  <br>
+  <em>Journal of Fluids and Structures, 2018.</em>
+  <br>
+  <a href="https://scholar.google.com/scholar?q=Bifurcations+and+Route+to+Chaos+for+Flow+over+an+Oscillating+Airfoil" target="_blank" rel="noopener noreferrer">
+    View Publication
+  </a>
+</p>
 
+<h2>Conference Publications</h2>
 
+<p>
+  <strong>Recurrent-Neural Network Prediction of Lift on an Oscillating Plate</strong>
+  <br>
+  <em>AIAA SciTech Forum, 2023.</em>
+  <br>
+  <a href="https://scholar.google.com/scholar?q=Recurrent-Neural+Network+Prediction+of+Lift+on+an+Oscillating+Plate" target="_blank" rel="noopener noreferrer">
+    View Publication
+  </a>
+</p>
+
+<p>
+  <strong>Computational Analysis of VIV and Its Potential in Energy Harvesting</strong>
+  <br>
+  <em>International Bhurban Conference on Applied Sciences and Technology (IBCAST), 2015.</em>
+  <br>
+  <a href="https://scholar.google.com/scholar?q=Computational+Analysis+of+VIV+and+Its+Potential+in+Energy+Harvesting" target="_blank" rel="noopener noreferrer">
+    View Publication
+  </a>
+</p>
+
+<h2>Manuscripts in Preparation</h2>
+
+<p>
+  <strong>Reinforcement Learning-Based Control of Sustained Power in OSWEC</strong>
+  <br>
+  <em>Manuscript in preparation.</em>
+</p>
+
+<p>
+  <strong>Toward Agentic AI in Control: Dynamics-Informed Incentives in Cart-Pole Stabilization</strong>
+  <br>
+  <em>Manuscript in preparation.</em>
+</p>
+
+<p>
+  <strong>Reinforcement Learning for Multi-Stability Control of Nonlinear Dynamical Systems</strong>
+  <br>
+  <em>Manuscript in preparation.</em>
+</p>
