@@ -324,3 +324,91 @@ body {
         background-attachment: fixed;
     }
 }
+/* ==========================================
+   RESEARCH SPECTRUM — LEFT SIDEBAR
+   ========================================== */
+
+.research-spectrum {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    padding-right: 10px;
+}
+
+.research-spectrum h3 {
+    color: #626B73;
+    font-size: 1em;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Seven-color spectrum divider */
+
+.spectrum-divider {
+    height: 2px;
+    width: 100%;
+    margin-bottom: 12px;
+    background: linear-gradient(
+        90deg,
+        #C93645,
+        #DF8038,
+        #DDB63D,
+        #39976A,
+        #378DBB,
+        #5149A5,
+        #9850B5
+    );
+}
+
+/* Individual research areas */
+
+.spectrum-item {
+    font-size: 0.78em;
+    font-weight: 500;
+    line-height: 1.5;
+    padding-left: 8px;
+    margin-bottom: 9px;
+    border-left: 3px solid currentColor;
+}
+
+/* Red */
+.spectrum-item:nth-of-type(2) {
+    color: #C93645;
+}
+
+/* Orange */
+.spectrum-item:nth-of-type(3) {
+    color: #B65E24;
+}
+
+/* Yellow */
+.spectrum-item:nth-of-type(4) {
+    color: #A18419;
+}
+
+/* Green */
+.spectrum-item:nth-of-type(5) {
+    color: #287B53;
+}
+
+/* Blue */
+.spectrum-item:nth-of-type(6) {
+    color: #28769F;
+}
+
+/* Indigo */
+.spectrum-item:nth-of-type(7) {
+    color: #5149A5;
+}
+
+/* Violet */
+.spectrum-item:nth-of-type(8) {
+    color: #85439F;
+}
+
+/* Keep the mobile profile compact */
+
+@media (max-width: 1023px) {
+    .research-spectrum {
+        display: none;
+    }
+}
