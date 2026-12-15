@@ -222,3 +222,74 @@ body {
     .page__content h6, .page__content a { color: #8CC8EA; }
     .page__content .btn--inverse:not([download]) { color: #B0A8F0; }
 }
+
+
+/* ==========================================
+   ADDITIONAL MATTE RAINBOW COLORS
+   ========================================== */
+
+/* Navigation links */
+
+.masthead .greedy-nav a[href$="/research/"] {
+    color: #C93645 !important;
+}
+
+.masthead .greedy-nav a[href$="/portfolio/"] {
+    color: #B65E24 !important;
+}
+
+.masthead .greedy-nav a[href$="/publications/"] {
+    color: #896900 !important;
+}
+
+.masthead .greedy-nav a[href$="/teaching/"] {
+    color: #287B53 !important;
+}
+
+.masthead .greedy-nav a[href$="/talks/"] {
+    color: #28769F !important;
+}
+
+.masthead .greedy-nav a[href$="/cv/"] {
+    color: #5149A5 !important;
+}
+
+.masthead .greedy-nav a[href$="/contact/"] {
+    color: #85439F !important;
+}
+
+/* Navigation hover */
+
+.masthead .greedy-nav a:hover {
+    color: #C93645 !important;
+}
+
+/* Sidebar icon colors */
+
+.author__urls li:nth-child(7n+1) i {
+    color: #C93645 !important;
+}
+
+.author__urls li:nth-child(7n+2) i {
+    color: #DF8038 !important;
+}
+
+.author__urls li:nth-child(7n+3) i {
+    color: #DDB63D !important;
+}
+
+.author__urls li:nth-child(7n+4) i {
+    color: #39976A !important;
+}
+
+.author__urls li:nth-child(7n+5) i {
+    color: #378DBB !important;
+}
+
+.author__urls li:nth-child(7n+6) i {
+    color: #5149A5 !important;
+}
+
+.author__urls li:nth-child(7n+7) i {
+    color: #9850B5 !important;
+}
