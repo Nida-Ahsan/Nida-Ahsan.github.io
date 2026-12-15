@@ -36,3 +36,110 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* ==========================================
+   Nida Ahsan - Custom Academic Website Design
+   ========================================== */
+
+/* Typography */
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Navigation bar */
+.masthead {
+    background-color: #142B45;
+    border-bottom: 3px solid #376B9E;
+}
+
+.greedy-nav {
+    background-color: #142B45;
+}
+
+.greedy-nav a {
+    color: #FFFFFF !important;
+    font-weight: 500;
+}
+
+.greedy-nav a:hover {
+    color: #B8D8F5 !important;
+}
+
+.greedy-nav .hidden-links {
+    background-color: #142B45;
+}
+
+/* Website name */
+.masthead__menu-item--lg a {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Page titles */
+.page__title {
+    color: #142B45;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Section headings */
+.page__content h2 {
+    color: #376B9E;
+    border-bottom: 2px solid #DCE7F1;
+    padding-bottom: 8px;
+    margin-top: 1.8em;
+}
+
+.page__content h3 {
+    color: #376B9E;
+}
+
+/* Profile photograph */
+.author__avatar img {
+    border: 3px solid #376B9E;
+    padding: 3px;
+}
+
+/* Sidebar */
+.author__name {
+    font-weight: 700;
+    font-size: 1.2em;
+}
+
+.author__bio {
+    font-size: 0.85em;
+    line-height: 1.6;
+}
+
+/* Links */
+.page__content a {
+    color: #376B9E;
+    text-decoration: none;
+}
+
+.page__content a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.page__footer {
+    background-color: #142B45;
+    color: #FFFFFF;
+}
+
+.page__footer a {
+    color: #DCE7F1 !important;
+}
+
+/* Dark mode compatibility */
+@media (prefers-color-scheme: dark) {
+    .page__title {
+        color: #8DBCE6;
+    }
+
+    .page__content h2,
+    .page__content h3,
+    .page__content a {
+        color: #8DBCE6;
+    }
+}
