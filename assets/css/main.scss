@@ -293,3 +293,25 @@ body {
 .author__urls li:nth-child(7n+7) i {
     color: #9850B5 !important;
 }
+
+
+/* ==========================================
+   PAGE-SPECIFIC HEADING COLORS
+   ========================================== */
+
+:root {
+    --page-accent: #252525;
+}
+
+.page__title,
+.archive__title,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4,
+.page__content h5,
+.page__content h6,
+.archive__item-title,
+.archive__item-title a {
+    color: var(--page-accent) !important;
+}
