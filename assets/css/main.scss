@@ -313,15 +313,13 @@ body {
 .archive__item-title a {
     color: var(--page-accent) !important;
 }
-/* ==========================================
-   MULTICOLOR NEURAL NETWORK BACKGROUND
-   ========================================== */
+/* MULTICOLOR NEURAL NETWORK BACKGROUND */
 
 @media screen and (min-width: 1400px) {
     body {
         background-image: url('/images/neural-network.svg');
         background-repeat: no-repeat;
-        background-position: right 40px center;
+        background-position: calc(50% + 550px) center;
         background-size: 600px 100vh;
         background-attachment: fixed;
     }
