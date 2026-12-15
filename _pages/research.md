@@ -1,10 +1,10 @@
-
 ---
 layout: single
-permalink: /research/
+permalink: /research/index.html
 title: "Research"
 author_profile: true
 ---
+
 
 ## Research Overview
 
