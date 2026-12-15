@@ -177,3 +177,21 @@ body {
 .masthead svg {
     color: #FFFFFF !important;
 }
+
+/* Override default theme navigation background */
+
+.masthead .masthead__inner-wrap,
+.masthead .masthead__menu,
+.masthead nav,
+.masthead .greedy-nav,
+.masthead .greedy-nav ul,
+.masthead .greedy-nav li,
+.masthead .greedy-nav a {
+    background: #142B45 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+}
+
+.masthead .greedy-nav a:hover {
+    color: #B8D8F5 !important;
+}
