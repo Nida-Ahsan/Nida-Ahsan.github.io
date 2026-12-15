@@ -48,25 +48,25 @@ body {
 
 /* Navigation bar */
 .masthead {
-    background-color: #142B45;
-    border-bottom: 3px solid #376B9E;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #DDB63D;
 }
 
 .greedy-nav {
-    background-color: #142B45;
+    background-color: #FFFFFF;
 }
 
 .greedy-nav a {
-    color: #FFFFFF !important;
+    color: #333333 !important;
     font-weight: 500;
 }
 
 .greedy-nav a:hover {
-    color: #B8D8F5 !important;
+    color: #C93645 !important;
 }
 
 .greedy-nav .hidden-links {
-    background-color: #142B45;
+    background-color: #FFFFFF;
 }
 
 /* Website name */
@@ -77,26 +77,26 @@ body {
 
 /* Page titles */
 .page__title {
-    color: #142B45;
+    color: #C93645;
     font-weight: 700;
     letter-spacing: -0.5px;
 }
 
 /* Section headings */
 .page__content h2 {
-    color: #376B9E;
-    border-bottom: 2px solid #DCE7F1;
+    color: #5149A5;
+    border-bottom: 2px solid #E8E3E0;
     padding-bottom: 8px;
     margin-top: 1.8em;
 }
 
 .page__content h3 {
-    color: #376B9E;
+    color: #85439F;
 }
 
 /* Profile photograph */
 .author__avatar img {
-    border: 3px solid #376B9E;
+    border: 3px solid #C93645;
     padding: 3px;
 }
 
@@ -113,7 +113,7 @@ body {
 
 /* Links */
 .page__content a {
-    color: #376B9E;
+    color: #28769F;
     text-decoration: none;
 }
 
@@ -123,12 +123,12 @@ body {
 
 /* Footer */
 .page__footer {
-    background-color: #142B45;
-    color: #FFFFFF;
+    background-color: #F8F7F5;
+    color: #333333;
 }
 
 .page__footer a {
-    color: #DCE7F1 !important;
+    color: #5149A5 !important;
 }
 
 /* Dark mode compatibility */
@@ -151,31 +151,31 @@ body {
 .greedy-nav,
 .greedy-nav .visible-links,
 .greedy-nav .hidden-links {
-    background-color: #142B45 !important;
+    background-color: #FFFFFF !important;
 }
 
 .greedy-nav a {
-    color: #FFFFFF !important;
+    color: #333333 !important;
 }
 
 .greedy-nav a:hover {
-    color: #B8D8F5 !important;
+    color: #C93645 !important;
 }
 
 .greedy-nav button {
-    background-color: #142B45 !important;
-    color: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    color: #333333 !important;
 }
 
 .greedy-nav .navicon,
 .greedy-nav .navicon::before,
 .greedy-nav .navicon::after {
-    background-color: #FFFFFF !important;
+    background-color: #333333 !important;
 }
 
 .masthead i,
 .masthead svg {
-    color: #FFFFFF !important;
+    color: #333333 !important;
 }
 
 /* Override default theme navigation background */
@@ -187,11 +187,38 @@ body {
 .masthead .greedy-nav ul,
 .masthead .greedy-nav li,
 .masthead .greedy-nav a {
-    background: #142B45 !important;
+    background: #FFFFFF !important;
     background-image: none !important;
-    color: #FFFFFF !important;
+    color: #333333 !important;
 }
 
 .masthead .greedy-nav a:hover {
-    color: #B8D8F5 !important;
+    color: #C93645 !important;
+}
+
+/* Matte rainbow: color-only additions */
+.masthead .masthead__menu-item--lg a,
+.author__name, .author__name a { color: #C93645 !important; }
+.page__content h1, .archive__title { color: #C93645; }
+.page__content h4 { color: #287B53; }
+.page__content h5 { color: #B65E24; }
+.page__content h6 { color: #28769F; }
+.page__content a:hover { color: #C93645; }
+.page__content .btn--primary { background-color: #B52D3C; color: #FFFFFF !important; }
+.page__content .btn--inverse { color: #5149A5; }
+.page__content .btn[download] { background-color: #287B53; color: #FFFFFF !important; }
+.masthead, .page__footer {
+    background-image: linear-gradient(90deg, #C93645, #DF8038, #DDB63D, #39976A, #378DBB, #5149A5, #9850B5);
+    background-size: 100% 3px;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+@media (prefers-color-scheme: dark) {
+    .page__title, .page__content h1, .archive__title { color: #F0808C; }
+    .page__content h2 { color: #B0A8F0; }
+    .page__content h3 { color: #D2A1E6; }
+    .page__content h4 { color: #8BD5AD; }
+    .page__content h5 { color: #F1AF78; }
+    .page__content h6, .page__content a { color: #8CC8EA; }
+    .page__content .btn--inverse:not([download]) { color: #B0A8F0; }
 }
