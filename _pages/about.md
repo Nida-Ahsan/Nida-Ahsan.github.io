@@ -1,12 +1,13 @@
-
 ---
-permalink: /
+layout: single
+permalink: /index.html
 title: "Bridging Physics and Artificial Intelligence"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
+
 
 ## About Me
 
