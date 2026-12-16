@@ -45,3 +45,14 @@
     );
 })();
 </script>
+<script>
+  function showNetwork() {
+    document.documentElement.classList.add('website-ready');
+  }
+
+  if (document.readyState === 'complete') {
+    showNetwork();
+  } else {
+    window.addEventListener('load', showNetwork, { once: true });
+  }
+</script>
