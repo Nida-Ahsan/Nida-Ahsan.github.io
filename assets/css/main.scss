@@ -460,3 +460,20 @@ body {
     }
 
 }
+
+/* ==========================================
+   REMOVE DEFAULT PAGE LOADING ANIMATION
+   ========================================== */
+
+.masthead,
+#main,
+.sidebar,
+.author__avatar,
+.author__content,
+.author__urls-wrapper,
+.page,
+.archive,
+.page__footer {
+    animation: none !important;
+    animation-delay: 0s !important;
+}
