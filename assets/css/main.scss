@@ -477,3 +477,27 @@ body {
     animation: none !important;
     animation-delay: 0s !important;
 }
+
+/* Hide decorative heading anchor symbols */
+
+.page__content .header-link,
+.page__content .anchorjs-link,
+.page__content .anchor-link {
+    display: none !important;
+}
+
+/* Mobile profile photograph */
+
+@media screen and (max-width: 767px) {
+
+    .author__avatar {
+        width: 80px !important;
+    }
+
+    .author__avatar img {
+        width: 75px !important;
+        max-width: 75px !important;
+        height: auto;
+    }
+
+}
