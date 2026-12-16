@@ -316,13 +316,19 @@ body {
 /* MULTICOLOR NEURAL NETWORK BACKGROUND */
 
 @media screen and (min-width: 1400px) {
+
     body {
-        background-image: url('/images/neural-network.svg');
+        background-image: none;
         background-repeat: no-repeat;
         background-position: calc(50% + 525px) calc(50% - 25px) !important;
         background-size: 300px 100vh;
         background-attachment: fixed;
     }
+
+    html.website-ready body {
+        background-image: url('/images/neural-network.svg');
+    }
+
 }
 /* ==========================================
    RESEARCH SPECTRUM — LEFT SIDEBAR
