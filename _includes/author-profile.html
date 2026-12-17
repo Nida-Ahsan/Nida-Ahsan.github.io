@@ -60,13 +60,21 @@
       {% endif %}
 
       {% if author.googlescholar %}
-        <li>
-          <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer">
-            <i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar
-          </a>
-        </li>
-      {% endif %}
+  <li>
+    <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer">
+      <i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar
+    </a>
+  </li>
+{% endif %}
 
+{% if author.googlescholar_stevens %}
+  <li>
+    <a href="{{ author.googlescholar_stevens }}" target="_blank" rel="noopener noreferrer">
+      <i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar (Stevens)
+    </a>
+  </li>
+{% endif %}
+      
       {% if author.orcid %}
         <li>
           <a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer">
