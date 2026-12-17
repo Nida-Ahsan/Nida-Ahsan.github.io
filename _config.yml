@@ -35,7 +35,8 @@ author:
   # Academic websites
   academia         :
   arxiv            :
-  googlescholar    : "https://scholar.google.com/citations?user=-03IMFkAAAAJ"
+  googlescholar: "https://scholar.google.com/citations?user=zrEuMccAAAAJ"
+  googlescholar_stevens: "https://scholar.google.com/citations?user=-03IMFkAAAAJ"
   inspire-hep      :
   impactstory      :
   orcid            : "https://orcid.org/0009-0003-5558-471X"
