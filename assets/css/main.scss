@@ -887,3 +887,13 @@ html[data-theme="dark"] .page__content .modern-home .modern-home__icons a {
 html[data-theme="dark"] {
     --global-bg-color: #000000;
 }
+
+/* Remove unnecessary space above the desktop footer */
+
+@media screen and (min-width: 769px) {
+
+    .page__footer {
+        margin-top: 0 !important;
+    }
+
+}
