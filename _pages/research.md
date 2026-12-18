@@ -68,4 +68,4 @@ and cardiovascular flow modeling.
 
 [Research Projects](/portfolio/) |
 [Publications](/publications/) |
-[CV & Resume](/cv/)
+[CV & Resume](/contact/#academic-curriculum-vitae)
