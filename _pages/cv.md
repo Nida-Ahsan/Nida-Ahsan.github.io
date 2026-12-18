@@ -1,48 +1,20 @@
 ---
 layout: single
-title: "CV & Resume"
-permalink: /cv/
+title: "Engagement"
+permalink: /engagement/
 author_profile: true
 ---
 
-<p>
-My academic curriculum vitae and professional resume
-are available below.
-</p>
+Exploring science, engineering, and artificial intelligence through writing and visual storytelling.
 
-<h2>Academic Curriculum Vitae</h2>
+## AI & Science Blog
 
-<p>
-A comprehensive overview of my academic background,
-research experience, publications, teaching experience,
-technical expertise, and professional achievements.
-</p>
+Articles on artificial intelligence, computational science, physics, and interdisciplinary engineering.
 
-<a href="/files/Nida_CV.pdf"
-   class="btn btn--primary"
-   target="_blank" rel="noopener noreferrer">
-   <i class="fas fa-file-pdf"></i> View Academic CV
-</a>
+*Coming soon.*
 
-<a href="/files/Nida_CV.pdf"
-   class="btn btn--inverse" download>
-   <i class="fas fa-download"></i> Download CV
-</a>
+## YouTube
 
-<h2>Professional Resume</h2>
+Scientific explanations, educational videos, computational demonstrations, and animations.
 
-<p>
-A concise overview of my professional experience,
-research background, technical skills, and qualifications.
-</p>
-
-<a href="/files/Nida_Resume.pdf"
-   class="btn btn--primary"
-   target="_blank" rel="noopener noreferrer">
-   <i class="fas fa-file-pdf"></i> View Resume
-</a>
-
-<a href="/files/Nida_Resume.pdf"
-   class="btn btn--inverse" download>
-   <i class="fas fa-download"></i> Download Resume
-</a>
+*Coming soon.*
