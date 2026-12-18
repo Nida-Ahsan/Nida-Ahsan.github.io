@@ -882,3 +882,52 @@ html[data-theme="dark"] .page__content .modern-home .modern-home__icons a {
     .page__content .modern-home .modern-home__portrait { max-width: 235px; }
     .modern-home__icons a { min-width: 44px; min-height: 44px; }
 }
+/* ==========================================
+   SOFT CHARCOAL DARK MODE
+   ========================================== */
+
+html[data-theme="dark"] {
+    --global-bg-color: #454A52;
+    --global-text-color: #F3F4F6;
+    --global-text-color-light: #D1D5DB;
+    --global-border-color: #64707D;
+}
+
+/* Brighter page headings */
+
+html[data-theme="dark"] .page__title,
+html[data-theme="dark"] .archive__title,
+html[data-theme="dark"] .page__content h2,
+html[data-theme="dark"] .page__content h3 {
+    color: color-mix(
+        in srgb, var(--page-accent) 40%, white
+    ) !important;
+}
+
+/* Brighter signature pink */
+
+html[data-theme="dark"] .page__content .modern-home .modern-home__name,
+html[data-theme="dark"] .author__name,
+html[data-theme="dark"] .author__name a {
+    color: #FF80B5 !important;
+}
+
+/* Brighter interdisciplinary spectrum */
+
+html[data-theme="dark"] .page__content .modern-home .modern-home__spectrum li {
+    color: color-mix(
+        in srgb, var(--spectrum-color) 30%, white
+    ) !important;
+}
+
+/* Brighter sidebar spectrum on other pages */
+
+html[data-theme="dark"] .spectrum-item {
+    filter: brightness(1.7);
+}
+
+/* Readable content links */
+
+html[data-theme="dark"] .page__content a:not(.btn):not(.modern-home__cta) {
+    color: #A8D8F0;
+}
