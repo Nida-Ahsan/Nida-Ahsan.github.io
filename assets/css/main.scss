@@ -940,3 +940,9 @@ html {
     background-color: transparent !important;
     transition: none !important;
 }
+/* Visible scrollbar in dark mode */
+
+html[data-theme="dark"] {
+    scrollbar-width: auto;
+    scrollbar-color: #999999 #202020;
+}
