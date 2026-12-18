@@ -1,76 +1,61 @@
 ---
-layout: single
+layout: splash
 title: "Bridging Physics and Artificial Intelligence"
+description: "Nida Ahsan — scientific AI researcher and computational engineer working across artificial intelligence, computational physics, and nonlinear dynamics."
 permalink: /index.html
-author_profile: true
+author_profile: false
 ---
 
-## About Me
+{% include base_path %}
+{% assign author = site.author %}
 
-I am a computational scientist and AI researcher with interdisciplinary expertise in scientific machine learning, computational physics, nonlinear dynamics, and physics-based modeling.
-
-My research focuses on developing physics-aware learning frameworks, recurrent neural networks, and simulation-based computational methods for complex physical systems.
-
-My interdisciplinary research experience spans aerospace engineering, cardiovascular flow modeling, fluid–structure interaction, and ocean engineering.
-
-## Research Vision
-
-My research aims to bridge physics and artificial intelligence by developing physically consistent, generalizable, and data-driven computational methods for complex dynamical systems across engineering and biomedical applications.
-
-I am particularly interested in integrating physical understanding with intelligent learning and control methodologies to address interdisciplinary scientific and engineering challenges.
-
-## Research Interests
-
-- Scientific Machine Learning
-- Deep and Hierarchical Reinforcement Learning
-- Nonlinear Dynamical Systems
-- Physics-Aware Artificial Intelligence
-- Intelligent and Adaptive Control
-- Computational Fluid Dynamics
-- Fluid–Structure Interaction
-- Simulation-Based Modeling and Optimization
-- Renewable Energy Systems
-- Cardiovascular Flow Modeling
-
-## Academic Background
-
-**Ph.D. in Ocean Engineering (2026)**  
-Stevens Institute of Technology, Hoboken, NJ, USA
-
-**M.S. in Computational Science and Engineering (2013)**  
-National University of Sciences and Technology (NUST), Islamabad, Pakistan
-
-**B.Sc. (Hons.) in Computational Physics (2009)**  
-University of the Punjab, Lahore, Pakistan
-
-## Professional Experience
-
-- **Research Assistant (2020–Present)**  
-  Stevens Institute of Technology, USA
-
-- **Teaching Assistant (Spring 2026)**  
-  Stevens Institute of Technology, USA
-
-- **Research Assistant (2019–2020)**  
-  University of North Texas, USA
-
-- **Lecturer (2014–2018)**  
-  Institute of Space Technology, Pakistan
-
-## Selected Highlights
-
-- Third Place, University-Wide Three Minute Thesis (3MT) Competition, 2026.
-- First Place, Departmental Three Minute Thesis (3MT) Competition, 2026.
-- Waterfront Scholar, Waterfront Conference, New York City, 2026.
-- Award of Appreciation, NUSTIAN USA, 2025.
-- Interdisciplinary research experience in artificial intelligence, computational physics, intelligent control, and scientific computing.
-
-## Explore My Work
-
-- [Research](/research/)
-- [Projects](/portfolio/)
-- [Publications](/publications/)
-- [Teaching](/teaching/)
-- [Talks, Awards & Achievements](/talks/)
-- [CV & Resume](/contact/#academic-curriculum-vitae)
-- [Contact](/contact/)
+<div class="modern-home">
+  <header class="modern-home__hero">
+    <p class="modern-home__eyebrow">Artificial Intelligence · Computational Science</p>
+    <h1 class="modern-home__name">{{ author.name }}</h1>
+    <h2 class="modern-home__headline">Bridging Physics and Artificial Intelligence.</h2>
+    <p class="modern-home__lead">Developing learning-based computational methods for complex physical systems.</p>
+    <a class="modern-home__cta" href="{{ base_path }}/contact/">Let's Collaborate <span aria-hidden="true">→</span></a>
+  </header>
+  <aside class="modern-home__profile" aria-label="Professional profile">
+    <img class="modern-home__portrait" src="{{ base_path }}/images/{{ author.avatar }}" alt="Portrait of {{ author.name }}" width="1996" height="2111" fetchpriority="high">
+    <nav class="modern-home__icons" aria-label="Academic and professional profiles">
+      {% if author.email %}<a href="mailto:{{ author.email }}" aria-label="Email" title="Email" style="--icon-color: #DF8038"><i class="fas fa-envelope" aria-hidden="true"></i></a>{% endif %}
+      {% if author.googlescholar %}<a href="{{ author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar" style="--icon-color: #DDB63D" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>{% endif %}
+      {% if author.googlescholar_stevens %}<a href="{{ author.googlescholar_stevens }}" aria-label="Google Scholar (Stevens)" title="Google Scholar (Stevens)" style="--icon-color: #39976A" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>{% endif %}
+      {% if author.orcid %}<a href="{{ author.orcid }}" aria-label="ORCID" title="ORCID" style="--icon-color: #378DBB" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid" aria-hidden="true"></i></a>{% endif %}
+      {% if author.researchgate %}<a href="{{ author.researchgate }}" aria-label="ResearchGate" title="ResearchGate" style="--icon-color: #5149A5" target="_blank" rel="noopener noreferrer"><i class="fab fa-researchgate" aria-hidden="true"></i></a>{% endif %}
+      {% if author.github %}<a href="https://github.com/{{ author.github }}" aria-label="GitHub" title="GitHub" style="--icon-color: #9850B5" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>{% endif %}
+      {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}" aria-label="LinkedIn" title="LinkedIn" style="--icon-color: #C93645" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a>{% endif %}
+      {% if author.youtube %}<a href="https://www.youtube.com/@{{ author.youtube }}" aria-label="YouTube" title="YouTube" style="--icon-color: #C93645" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube" aria-hidden="true"></i></a>{% endif %}
+    </nav>
+    {% if author.location %}<p class="modern-home__location"><i class="fas fa-location-dot" aria-hidden="true"></i> {{ author.location }}</p>{% endif %}
+    <section class="modern-home__spectrum" aria-labelledby="home-spectrum-title">
+      <h2 id="home-spectrum-title">Interdisciplinary Spectrum</h2>
+      <ul>
+        <li style="--spectrum-color: #C93645">Artificial Intelligence</li>
+        <li style="--spectrum-color: #B65E24">Reinforcement Learning</li>
+        <li style="--spectrum-color: #A18419">Computational Physics</li>
+        <li style="--spectrum-color: #287B53">Nonlinear Dynamics</li>
+        <li style="--spectrum-color: #28769F">Fluid Dynamics</li>
+        <li style="--spectrum-color: #5149A5">Ocean Engineering</li>
+        <li style="--spectrum-color: #85439F">Aerospace Engineering</li>
+      </ul>
+    </section>
+  </aside>
+  <div class="modern-home__details">
+    <section class="modern-home__section" aria-labelledby="home-about-title">
+      <h2 id="home-about-title">About Me</h2>
+      <p>I am a computational scientist and AI researcher with interdisciplinary expertise in scientific machine learning, computational physics, nonlinear dynamics, and physics-based modeling.</p>
+      <p>My research experience spans aerospace engineering, ocean engineering, renewable energy, fluid–structure interaction, and cardiovascular flow modeling.</p>
+    </section>
+    <section class="modern-home__section" aria-labelledby="home-education-title">
+      <h2 id="home-education-title">Academic Background</h2>
+      <ul class="modern-home__education">
+        <li><strong>Ph.D. in Ocean Engineering (2026)</strong><span>Stevens Institute of Technology, Hoboken, NJ, USA</span></li>
+        <li><strong>M.S. in Computational Science and Engineering (2013)</strong><span>National University of Sciences and Technology (NUST), Islamabad, Pakistan</span></li>
+        <li><strong>B.Sc. (Hons.) in Computational Physics (2009)</strong><span>University of the Punjab, Lahore, Pakistan</span></li>
+      </ul>
+    </section>
+  </div>
+</div>
