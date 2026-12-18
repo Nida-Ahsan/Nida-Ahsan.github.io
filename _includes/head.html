@@ -2,6 +2,37 @@
 
 <meta charset="utf-8">
 
+<!-- Apply the saved theme before rendering -->
+<script>
+(function () {
+    let theme;
+
+    try {
+        theme = localStorage.getItem("theme");
+    } catch (e) {
+        theme = null;
+    }
+
+    if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia(
+            "(prefers-color-scheme: dark)"
+        ).matches ? "dark" : "light";
+    }
+
+    if (theme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+        document.documentElement.removeAttribute("data-theme");
+    }
+})();
+</script>
+
+<style>
+    html[data-theme="dark"] {
+        background-color: #000000;
+    }
+</style>
+
 {% include seo.html %}
 
 <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
