@@ -897,3 +897,25 @@ html[data-theme="dark"] {
     }
 
 }
+
+/* ==========================================
+   STABILIZE WEBSITE LAYOUT ON REFRESH
+   ========================================== */
+
+/* Reserve scrollbar space */
+html {
+    scrollbar-gutter: stable;
+}
+
+/* Prevent heading movement caused by anchor links */
+.page__content .heading-permalink,
+.archive .heading-permalink,
+.page__content :is(h1,h2,h3,h4,h5,h6) > a[href^="#"]:empty {
+    display: none !important;
+}
+
+/* Reserve space for the profile photograph */
+.author__avatar img {
+    aspect-ratio: 1996 / 2111;
+    object-fit: cover;
+}
