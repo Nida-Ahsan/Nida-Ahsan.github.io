@@ -72,5 +72,5 @@ University of the Punjab, Lahore, Pakistan
 - [Publications](/publications/)
 - [Teaching](/teaching/)
 - [Talks, Awards & Achievements](/talks/)
-- [Curriculum Vitae](/cv/)
+- [CV & Resume](/contact/#academic-curriculum-vitae)
 - [Contact](/contact/)
