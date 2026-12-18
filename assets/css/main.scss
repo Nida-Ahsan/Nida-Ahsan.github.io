@@ -618,3 +618,30 @@ body {
     }
 
 }
+
+/* Keep website content in front of the neural network */
+
+@media screen and (min-width: 1400px) {
+
+    .page__title,
+    .archive__title,
+    .page__content h1,
+    .page__content h2,
+    .page__content h3,
+    .page__content h4,
+    .page__content p,
+    .page__content ul,
+    .page__content ol,
+    .page__content table,
+    .page__content figure,
+    .page__content img,
+    .archive h2,
+    .archive h3,
+    .archive p,
+    .archive img,
+    .research-project-text,
+    .research-project-media {
+        background-color: var(--global-bg-color, #FFFFFF);
+    }
+
+}
