@@ -328,9 +328,9 @@ body {
 
     body {
         background-image: none;
-        background-repeat: no-repeat;
-        background-position: calc(50% + 525px) calc(50% - 25px) !important;
-        background-size: 300px 100vh;
+        background-repeat: repeat-y;
+        background-position: calc(50% + 525px) center !important;
+        background-size: 300px 110vh;
         background-attachment: fixed;
     }
 
