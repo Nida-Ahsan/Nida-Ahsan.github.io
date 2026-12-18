@@ -13,6 +13,12 @@ learning frameworks and computational methodologies for complex
 physical systems, with an emphasis on adaptability, generalization,
 and physical consistency.
 
+## Research Vision
+
+My research aims to bridge physics and artificial intelligence by developing physically consistent, generalizable, and data-driven computational methods for complex dynamical systems across engineering and biomedical applications.
+
+I am particularly interested in integrating physical understanding with intelligent learning and control methodologies to address interdisciplinary scientific and engineering challenges.
+
 ## Research Directions
 
 ### Scientific Machine Learning and Physics-Aware AI
@@ -57,7 +63,8 @@ and cardiovascular flow modeling.
   Learning, Scientific Machine Learning, RNNs, LSTM,
   Physics-Informed Machine Learning.
 - **Computational Methods:** Nonlinear Dynamics, CFD, FSI,
-  Numerical Analysis, MPC, Optimization, Nondimensionalization.
+  Numerical Analysis, MPC, Simulation-Based Modeling and Optimization,
+  Nondimensionalization.
 - **Programming:** Python, MATLAB, C, C++, Fortran.
 - **Modeling and Simulation:** Simulink, ANSYS Fluent,
   ANSYS Workbench, Mathematica, Tecplot.
