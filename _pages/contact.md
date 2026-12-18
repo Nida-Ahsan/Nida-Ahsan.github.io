@@ -23,13 +23,13 @@ research experience, publications, teaching experience,
 technical expertise, and professional achievements.
 </p>
 
-<a href="/files/Nida_CV.pdf"
+<a href="/files/Nida_CV.pdf?v={{ site.time | date: '%s' }}"
    class="btn btn--primary"
    target="_blank" rel="noopener noreferrer">
    <i class="fas fa-file-pdf"></i> View Academic CV
 </a>
 
-<a href="/files/Nida_CV.pdf"
+<a href="/files/Nida_CV.pdf?v={{ site.time | date: '%s' }}"
    class="btn btn--inverse" download>
    <i class="fas fa-download"></i> Download CV
 </a>
@@ -41,13 +41,13 @@ A concise overview of my professional experience,
 research background, technical skills, and qualifications.
 </p>
 
-<a href="/files/Nida_Resume.pdf"
+<a href="/files/Nida_Resume.pdf?v={{ site.time | date: '%s' }}"
    class="btn btn--primary"
    target="_blank" rel="noopener noreferrer">
    <i class="fas fa-file-pdf"></i> View Resume
 </a>
 
-<a href="/files/Nida_Resume.pdf"
+<a href="/files/Nida_Resume.pdf?v={{ site.time | date: '%s' }}"
    class="btn btn--inverse" download>
    <i class="fas fa-download"></i> Download Resume
 </a>
