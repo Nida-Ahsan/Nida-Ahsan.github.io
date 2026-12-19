@@ -780,7 +780,10 @@ body {
     margin: 6px 0 20px;
 }
 
-.modern-home__location i { color: #C93645; margin-right: 4px; }
+.modern-home__location i {
+    color: var(--accent-research);
+    margin-right: 4px;
+}
 
 .page__content .modern-home .modern-home__section {
     border-top: 1px solid var(--global-border-color, #E8E3E0);
@@ -841,14 +844,6 @@ body {
 .modern-home__education span { display: block; }
 .modern-home__education span { font-size: 0.94em; }
 
-
-html[data-theme="dark"] .page__content .modern-home .modern-home__spectrum li {
-    color: color-mix(in srgb, var(--spectrum-color) 45%, #FFF);
-}
-
-html[data-theme="dark"] .page__content .modern-home .modern-home__icons a {
-    color: color-mix(in srgb, var(--icon-color) 50%, #FFF) !important;
-}
 
 /* Small screens: introduction, photograph/profile, then supporting details. */
 @media (max-width: 767px) {
