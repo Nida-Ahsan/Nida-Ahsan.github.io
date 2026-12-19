@@ -981,3 +981,41 @@ html:not([data-theme="dark"]) #theme-icon::before {
     }
 
 }
+
+/* ==========================================
+   ACCESSIBLE RAINBOW TEXT COLORS
+   ========================================== */
+
+:root {
+    --accent-research: #C93645;
+    --accent-projects: #B65E24;
+    --accent-publications: #8C7214;
+    --accent-teaching: #287B53;
+    --accent-highlights: #28769F;
+    --accent-engagement: #5149A5;
+    --accent-contact: #85439F;
+    --accent-home: #626B73;
+}
+
+/* Lighter heading colors in dark mode */
+
+html[data-theme="dark"] {
+    --accent-research: #F0808C;
+    --accent-projects: #F2A65E;
+    --accent-publications: #E8C75B;
+    --accent-teaching: #82CCA1;
+    --accent-highlights: #8CC8EA;
+    --accent-engagement: #B0A8F0;
+    --accent-contact: #D2A1E6;
+    --accent-home: #E5E7EB;
+}
+
+/* Navigation remains white in both modes */
+
+.masthead .greedy-nav a[href$="/portfolio/"] {
+    color: #B65E24 !important;
+}
+
+.masthead .greedy-nav a[href$="/publications/"] {
+    color: #8C7214 !important;
+}
