@@ -1,7 +1,7 @@
 ---
 layout: splash
 title: "Bridging Physics and Artificial Intelligence"
-description: "Nida Ahsan — scientific AI researcher and computational engineer working across artificial intelligence, computational physics, and nonlinear dynamics."
+description: "Nida Ahsan — scientific AI researcher and computational engineer working across artificial intelligence, computational science, and nonlinear dynamics."
 permalink: /index.html
 author_profile: false
 ---
@@ -88,7 +88,7 @@ author_profile: false
       <ul>
         <li style="--spectrum-color: var(--accent-research)">Artificial Intelligence</li>
         <li style="--spectrum-color: var(--accent-projects)">Reinforcement Learning</li>
-        <li style="--spectrum-color: var(--accent-publications)">Computational Physics</li>
+        <li style="--spectrum-color: var(--accent-publications)">Computational Science</li>
         <li style="--spectrum-color: var(--accent-teaching)">Nonlinear Dynamics</li>
         <li style="--spectrum-color: var(--accent-highlights)">Fluid Dynamics</li>
         <li style="--spectrum-color: var(--accent-engagement)">Ocean Engineering</li>
