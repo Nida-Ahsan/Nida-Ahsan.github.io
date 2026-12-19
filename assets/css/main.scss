@@ -327,15 +327,11 @@ body {
 @media screen and (min-width: 1400px) {
 
     body {
-        background-image: none;
+        background-image: url('/images/neural-network.svg');
         background-repeat: repeat-y;
         background-position: calc(50% + 525px) center !important;
         background-size: 300px 110vh;
         background-attachment: fixed;
-    }
-
-    html.website-ready body {
-        background-image: url('/images/neural-network.svg');
     }
 
 }
