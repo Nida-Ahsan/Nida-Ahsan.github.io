@@ -1019,3 +1019,37 @@ html[data-theme="dark"] {
 .masthead .greedy-nav a[href$="/publications/"] {
     color: #8C7214 !important;
 }
+
+/* Adaptive Interdisciplinary Spectrum colors */
+
+.research-spectrum h3 {
+    color: var(--accent-home) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(2) {
+    color: var(--accent-research) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(3) {
+    color: var(--accent-projects) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(4) {
+    color: var(--accent-publications) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(5) {
+    color: var(--accent-teaching) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(6) {
+    color: var(--accent-highlights) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(7) {
+    color: var(--accent-engagement) !important;
+}
+
+.research-spectrum .spectrum-item:nth-of-type(8) {
+    color: var(--accent-contact) !important;
+}
