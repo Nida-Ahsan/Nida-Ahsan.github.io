@@ -96,7 +96,7 @@ body {
 
 /* Profile photograph */
 .author__avatar img {
-    border: 3px solid #E05293;
+    border: 3px solid var(--signature-pink);
     padding: 3px;
 }
 
@@ -205,7 +205,7 @@ body {
 /* Profile name — signature pink */
 .author__name,
 .author__name a {
-    color: #E05293 !important;
+    color: var(--signature-pink) !important;
 }
 
 .page__content h1, .archive__title { color: #C93645; }
@@ -691,7 +691,7 @@ body {
 }
 
 .page__content .modern-home .modern-home__name {
-    color: #E05293 !important;
+    color: var(--signature-pink) !important;
     font-size: clamp(2.05rem, 4vw, 3.15rem);
     line-height: 1.08;
     letter-spacing: -0.035em;
@@ -736,7 +736,7 @@ body {
 
 .modern-home__cta:focus-visible,
 .modern-home__icons a:focus-visible {
-    outline: 2px solid #E05293;
+    outline: 2px solid var(--signature-pink);
     outline-offset: 4px;
 }
 
@@ -1186,8 +1186,8 @@ html[data-theme="dark"] .page__footer-copyright {
     color: #FFFFFF !important;
 }
 
-html[data-theme="dark"] .page__footer-copyright strong {
-    color: #E05293 !important;
+.page__footer-copyright strong {
+    color: var(--signature-pink) !important;
 }
 /* ==========================================
    MATTE SILVER LET'S CONNECT BUTTON
@@ -1220,4 +1220,14 @@ html[data-theme="dark"] {
 
 body:has(.modern-home) {
     background-image: none !important;
+}
+
+/* Signature pink — adaptive to light and dark modes */
+
+:root {
+    --signature-pink: #DB2777;
+}
+
+html[data-theme="dark"] {
+    --signature-pink: #E05293;
 }
