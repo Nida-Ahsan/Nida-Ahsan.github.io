@@ -69,4 +69,4 @@ physics, nonlinear dynamics, and intelligent control.
 
 ## Location
 
-New Jersey, United States
+Metro New York, United States
