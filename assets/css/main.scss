@@ -1053,3 +1053,33 @@ html[data-theme="dark"] {
 .research-spectrum .spectrum-item:nth-of-type(8) {
     color: var(--accent-contact) !important;
 }
+
+/* Adaptive sidebar icon colors */
+
+.author__urls li:nth-child(7n+1) i {
+    color: var(--accent-research) !important;
+}
+
+.author__urls li:nth-child(7n+2) i {
+    color: var(--accent-projects) !important;
+}
+
+.author__urls li:nth-child(7n+3) i {
+    color: var(--accent-publications) !important;
+}
+
+.author__urls li:nth-child(7n+4) i {
+    color: var(--accent-teaching) !important;
+}
+
+.author__urls li:nth-child(7n+5) i {
+    color: var(--accent-highlights) !important;
+}
+
+.author__urls li:nth-child(7n+6) i {
+    color: var(--accent-engagement) !important;
+}
+
+.author__urls li:nth-child(7n+7) i {
+    color: var(--accent-contact) !important;
+}
