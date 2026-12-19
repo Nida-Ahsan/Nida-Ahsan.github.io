@@ -1215,3 +1215,9 @@ html[data-theme="dark"] {
 .modern-home__cta:focus-visible {
     outline-color: var(--button-silver);
 }
+
+/* Remove neural network background from homepage only */
+
+body:has(.modern-home) {
+    background-image: none !important;
+}
