@@ -15,7 +15,7 @@ author_profile: false
     <h1 class="modern-home__name">{{ author.name }}</h1>
     <h2 class="modern-home__headline">Bridging Physics and Artificial Intelligence.</h2>
     <p class="modern-home__lead">Developing learning-based computational methods for complex physical systems.</p>
-    <a class="modern-home__cta" href="{{ base_path }}/contact/">Let's Collaborate <span aria-hidden="true">→</span></a>
+    <a class="modern-home__cta" href="{{ base_path }}/contact/">Let's Connect <span aria-hidden="true">→</span></a>
   </header>
   <aside class="modern-home__profile" aria-label="Professional profile">
     <img class="modern-home__portrait" src="{{ base_path }}/images/{{ author.avatar }}" alt="Portrait of {{ author.name }}" width="1996" height="2111" fetchpriority="high">
