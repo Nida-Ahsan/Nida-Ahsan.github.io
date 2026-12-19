@@ -26,7 +26,7 @@
     "layout/buttons",
     "layout/notices",
     "layout/masthead",
-    "layout/navigation",
+    "layout/",
     "layout/footer",
     "syntax",
 
@@ -46,7 +46,7 @@ body {
     line-height: 1.7;
 }
 
-/* Navigation bar */
+/*  bar */
 .masthead {
     background-color: #FFFFFF;
     border-bottom: 3px solid #DDB63D;
@@ -143,7 +143,7 @@ body {
         color: #8DBCE6;
     }
 }
-/* Fix navigation background and visibility */
+/* Fix  background and visibility */
 
 .masthead,
 .masthead__inner-wrap,
@@ -1021,7 +1021,7 @@ html[data-theme="dark"] {
     --accent-home: #E5E7EB;
 }
 
-/* Navigation remains white in both modes */
+/* Navigation colors in light mode */
 
 .masthead .greedy-nav a[href$="/portfolio/"] {
     color: #B65E24 !important;
@@ -1093,4 +1093,99 @@ html[data-theme="dark"] {
 
 .author__urls li:nth-child(7n+7) i {
     color: var(--accent-contact) !important;
+}
+
+/* ==========================================
+   COMPLETE DARK MODE — HEADER AND FOOTER
+   ========================================== */
+
+/* Dark navigation backgrounds */
+
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .masthead .masthead__inner-wrap,
+html[data-theme="dark"] .masthead .masthead__menu,
+html[data-theme="dark"] .masthead nav,
+html[data-theme="dark"] .masthead .greedy-nav,
+html[data-theme="dark"] .masthead .greedy-nav ul,
+html[data-theme="dark"] .masthead .greedy-nav li,
+html[data-theme="dark"] .masthead .greedy-nav a,
+html[data-theme="dark"] .greedy-nav button {
+    background-color: #141414 !important;
+}
+
+/* Homepage navigation tab */
+
+html[data-theme="dark"] .masthead .masthead__menu-item--lg a {
+    color: #FFFFFF !important;
+}
+
+/* Adaptive rainbow navigation colors */
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/research/"] {
+    color: var(--accent-research) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/portfolio/"] {
+    color: var(--accent-projects) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/publications/"] {
+    color: var(--accent-publications) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/teaching/"] {
+    color: var(--accent-teaching) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/talks/"] {
+    color: var(--accent-highlights) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/engagement/"] {
+    color: var(--accent-engagement) !important;
+}
+
+html[data-theme="dark"] .masthead .greedy-nav a[href$="/contact/"] {
+    color: var(--accent-contact) !important;
+}
+
+/* Navigation hover */
+
+html[data-theme="dark"] .masthead .greedy-nav a:hover {
+    color: #FFFFFF !important;
+}
+
+/* Make the outlined moon icon visible */
+
+html[data-theme="dark"] #theme-icon::before {
+    filter: invert(1);
+}
+
+/* Mobile  menu icon */
+
+html[data-theme="dark"] .greedy-nav .navicon,
+html[data-theme="dark"] .greedy-nav .navicon::before,
+html[data-theme="dark"] .greedy-nav .navicon::after {
+    background-color: #FFFFFF !important;
+}
+
+/*  underline */
+
+html[data-theme="dark"] .greedy-nav .visible-links a::before {
+    background-color: #CCCCCC !important;
+}
+
+/* Dark footer */
+
+html[data-theme="dark"] .page__footer {
+    background-color: #141414 !important;
+    color: #FFFFFF !important;
+}
+
+html[data-theme="dark"] .page__footer-copyright {
+    color: #FFFFFF !important;
+}
+
+html[data-theme="dark"] .page__footer-copyright strong {
+    color: #F472B6 !important;
 }
