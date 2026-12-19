@@ -1189,3 +1189,29 @@ html[data-theme="dark"] .page__footer-copyright {
 html[data-theme="dark"] .page__footer-copyright strong {
     color: #F472B6 !important;
 }
+/* ==========================================
+   MATTE SILVER LET'S CONNECT BUTTON
+   ========================================== */
+
+:root {
+    --button-silver: #C0C0C0;
+    --button-silver-hover: #A8A8A8;
+}
+
+html[data-theme="dark"] {
+    --button-silver: #D1D5DB;
+    --button-silver-hover: #BFC5CE;
+}
+
+.page__content .modern-home .modern-home__cta {
+    background: var(--button-silver);
+    color: #222222 !important;
+}
+
+.page__content .modern-home .modern-home__cta:hover {
+    background: var(--button-silver-hover);
+}
+
+.modern-home__cta:focus-visible {
+    outline-color: var(--button-silver);
+}
