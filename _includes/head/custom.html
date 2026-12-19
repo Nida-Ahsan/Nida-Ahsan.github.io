@@ -2,7 +2,7 @@
 
 <!-- start custom head snippets -->
 
-<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<!-- Support for jQuery -->
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
 
 <!-- Support for Academicons -->
@@ -10,7 +10,7 @@
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></noscript>
 
 <!-- Support for Font Awesome -->
- <link rel="preload" href="{{ base_path }}/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preload" href="{{ base_path }}/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/fontawesome.css"></noscript>
 
 <!-- Custom seven-color neural network favicon -->
@@ -25,16 +25,17 @@
 
 <!-- end custom head snippets -->
 
+<!-- Adaptive page heading colors -->
 <script>
 (function () {
     const pageColors = {
-        research:     "#C93645",
-        portfolio:    "#DF8038",
-        publications: "#DDB63D",
-        teaching:     "#287B53",
-        talks:        "#28769F",
-        engagement:   "#5149A5",
-        contact:      "#85439F"
+        research:     "var(--accent-research)",
+        portfolio:    "var(--accent-projects)",
+        publications: "var(--accent-publications)",
+        teaching:     "var(--accent-teaching)",
+        talks:        "var(--accent-highlights)",
+        engagement:   "var(--accent-engagement)",
+        contact:      "var(--accent-contact)"
     };
 
     const page = window.location.pathname
@@ -42,10 +43,11 @@
 
     document.documentElement.style.setProperty(
         "--page-accent",
-        pageColors[page] || "#626B73"
+        pageColors[page] || "var(--accent-home)"
     );
 })();
 </script>
+
 <script>
   function showNetwork() {
     document.documentElement.classList.add('website-ready');
